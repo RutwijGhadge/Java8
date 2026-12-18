@@ -1,6 +1,4 @@
 package LRUCache;
-
-import java.awt.*;
 import java.util.HashMap;
 
 public class LRUCache {
