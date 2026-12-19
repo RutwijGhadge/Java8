@@ -1,4 +1,4 @@
-package MasterCard;
+package MasterCard.ImmutableClass;
 
 public class Address {
     //city , state , pincode

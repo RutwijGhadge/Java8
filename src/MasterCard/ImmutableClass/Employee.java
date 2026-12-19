@@ -1,4 +1,4 @@
-package MasterCard;
+package MasterCard.ImmutableClass;
 
 public final class Employee {
     //Name, Salary , Address
