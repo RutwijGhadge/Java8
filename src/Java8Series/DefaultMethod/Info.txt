@@ -1,0 +1,16 @@
+    Before Java 8 : Only abstract methods are allowed inside the interface
+    after java 8 : we can add a default method inside the interface and also we have to provide the implementation
+
+    Why introduced:
+        Default methods were introduced for backward compatibility
+        Before the default methods : all classes implementing the interface has to override all the methods from the interface (forced implementation)
+        after the addition of default methods : child classes are not forced to implement them & they can provide their own implementation without overriding those default methods.
+        it is optional for the child classes to implement the Default method , but in case of abstract method child classes forced to give the implementation for those.
+
+
+    Rules for default method :
+    a) there can be multiple default methods in a same interface .(Possible)
+    b) Child class can override the default method and provide their own implementation.
+    c) If a class implements multiple interfaces with the same default method , it must override that method
+    d) If a class a extends the another class b and an interface c with the default method : then implementation from the class b gets the precedence
+    e) In any other class I can override the Method from Object class but you cannot override the method in the interface and give the default keyword

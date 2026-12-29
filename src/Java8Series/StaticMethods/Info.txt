@@ -1,0 +1,16 @@
+Sometimes we need a method which has unique implementation in an interface and child class cannot override that method to give their own implementation.
+i.e the Behaviour or logic inside the static method is common for all the child classes
+
+//default method vs static method
+Child class can override the default methods (optional for child classes to override the default methods)
+child class cannot override the static methods
+we cannot call default method from a static method.
+
+
+that is why static methods comes into picture.
+
+Rules:
+1) There can be multiple static methods present in an interface.
+2) We can call static method inside the static method.
+3) Static methods must have an implementation in an interface.(as no child class can override that method so its logical)
+4) Static methods can be invoked by Interface's Name.
