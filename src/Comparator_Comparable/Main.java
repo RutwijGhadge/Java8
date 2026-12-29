@@ -46,4 +46,6 @@ In case of Comparable : we have to implement the interface , Override the compar
 In case of Comparator : don't have to implement or override the method
                       : It is a Functional Interface where only one method doesn't have the implementation logic - we have to provide that implementation
                       : We can use the lambda function to implement the functional Interface.
+
+If we are using both Comparable and Comparator - then Comparator takes the precedence over Comparable
  */
