@@ -1,6 +1,6 @@
 package Comparator_Comparable;
 
-public class Employee{
+public class Employee implements Comparable{
     public int id;
     public String name;
     public int age;
@@ -45,14 +45,14 @@ public class Employee{
     }
 
 
-//    @Override
-//    public int compareTo(Object o) {
-//        Employee employee = (Employee) o;
-//        if(this.getAge() == employee.getAge())
-//            return 0;
-//        else if(this.getAge() > employee.getAge())
-//            return -1;
-//        else
-//            return 1;
-//    }
+    @Override
+    public int compareTo(Object o) {
+        Employee employee = (Employee) o;
+        if(this.getAge() == employee.getAge())
+            return 0;
+        else if(this.getAge() > employee.getAge())
+            return -1;
+        else
+            return 1;
+    }
 }
